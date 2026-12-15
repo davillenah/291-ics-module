@@ -1,0 +1,1 @@
+{"valves": [{"service": "feed water flow"}, {"service": "condensate tank level"}, {"service": "oil return pressure"}], "catalogue": {"name": "example globe valve (fictitious)"}, "opening": {"source": "design criterion of the example"}}

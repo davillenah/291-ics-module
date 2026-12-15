@@ -1,0 +1,11 @@
+{
+ "id": "example-process-unit",
+ "discipline": "instrumentation-control",
+ "system_type": "industrial",
+ "modules": [
+  "valve-sizing"
+ ],
+ "publish": {},
+ "synthetic_data": true,
+ "imports": []
+}

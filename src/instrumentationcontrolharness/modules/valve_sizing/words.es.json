@@ -1,0 +1,9 @@
+{
+ "header": "| **Válvula** | **Servicio** | **Caudal máx. (m³/h) / Δp (bar)** | **Caudal mín. (m³/h) / Δp (bar)** | **Kv máx.** | **Cv requerido** | **Medida** | **Apertura (%)** |",
+ "no_size": "ninguna del catálogo",
+ "matters": {
+  "no_size": "Ninguna medida del catálogo aloja el Cv de {cv} de la válvula {tag} dentro de la apertura máxima: hace falta una medida mayor o revisar la caída de presión asignada.",
+  "low_opening": "La válvula {tag} trabaja al {opening} % de su Cv en el caudal mínimo, por debajo del {lowest} % declarado: conviene una medida menor, otra característica o dividir el servicio.",
+  "scope": "El cálculo vale para líquido en flujo turbulento sin estrangulamiento (*choked flow*): el flujo crítico, la cavitación, la corrección por viscosidad y los factores de geometría de la cañería se verifican con los datos del fabricante y la IEC 60534-2-1, que aún no está en la biblioteca."
+ }
+}

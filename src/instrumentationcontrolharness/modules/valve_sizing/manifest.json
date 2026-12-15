@@ -1,0 +1,15 @@
+{
+  "id": "valve-sizing",
+  "version": "1.0.0",
+  "title": "Control valve sizing for liquids (ICS-MC-01)",
+  "question": "Which flow coefficient does every control valve need at its maximum and minimum flow, and which catalogue size holds it within the declared opening range?",
+  "covers": "incompressible liquids in turbulent, non-choked flow: Kv and Cv from their definitions; choked flow, cavitation, viscous correction and piping geometry factors are not calculated",
+  "entry_point": "instrumentationcontrolharness.modules.valve_sizing.module:ValveSizingModule",
+  "template": "template.es.md",
+  "delivery": {
+    "es": ["01_Valvulas_de_control", "ICS-MC-01_Dimensionamiento_de_valvulas"],
+    "en": ["01_Control_Valves", "ICS-MC-01_Control_Valve_Sizing"]
+  },
+  "requires": [],
+  "publishes": ["instrumentation.control_valves"]
+}

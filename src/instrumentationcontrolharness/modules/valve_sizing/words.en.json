@@ -1,0 +1,9 @@
+{
+ "header": "| **Valve** | **Service** | **Max. flow (m³/h) / Δp (bar)** | **Min. flow (m³/h) / Δp (bar)** | **Max. Kv** | **Required Cv** | **Size** | **Opening (%)** |",
+ "no_size": "none of the catalogue",
+ "matters": {
+  "no_size": "No catalogue size holds the Cv of {cv} of valve {tag} within the highest opening: a larger size or a review of the allotted pressure drop is needed.",
+  "low_opening": "Valve {tag} works at {opening} % of its Cv at the minimum flow, below the declared {lowest} %: a smaller size, another characteristic or a split service is advisable.",
+  "scope": "The calculation holds for liquid in turbulent flow without choking: choked flow, cavitation, the viscous correction and the piping geometry factors are checked with the manufacturer's data and IEC 60534-2-1, which is not in the library yet."
+ }
+}

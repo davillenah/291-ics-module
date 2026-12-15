@@ -1,0 +1,103 @@
+{
+ "title": "Inputs of valve-sizing",
+ "type": "object",
+ "properties": {
+  "catalogue": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": "string"
+    },
+    "sizes": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "rated_cv": {
+        "type": "number"
+       },
+       "size": {
+        "type": "string"
+       }
+      },
+      "additionalProperties": false,
+      "required": [
+       "rated_cv",
+       "size"
+      ]
+     }
+    }
+   },
+   "required": [
+    "name",
+    "sizes"
+   ],
+   "additionalProperties": false
+  },
+  "opening": {
+   "type": "object",
+   "properties": {
+    "highest": {
+     "type": "number"
+    },
+    "lowest": {
+     "type": "number"
+    },
+    "source": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "highest",
+    "lowest",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "valves": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "density_kg_m3": {
+      "type": "number"
+     },
+     "drop_max_bar": {
+      "type": "number"
+     },
+     "drop_min_bar": {
+      "type": "number"
+     },
+     "flow_max_m3_h": {
+      "type": "number"
+     },
+     "flow_min_m3_h": {
+      "type": "number"
+     },
+     "service": {
+      "type": "string"
+     },
+     "tag": {
+      "type": "string"
+     }
+    },
+    "additionalProperties": false,
+    "required": [
+     "density_kg_m3",
+     "drop_max_bar",
+     "drop_min_bar",
+     "flow_max_m3_h",
+     "flow_min_m3_h",
+     "service",
+     "tag"
+    ]
+   }
+  }
+ },
+ "required": [
+  "catalogue",
+  "opening",
+  "valves"
+ ],
+ "additionalProperties": false
+}

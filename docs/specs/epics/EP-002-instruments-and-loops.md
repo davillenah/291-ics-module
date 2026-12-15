@@ -1,5 +1,5 @@
 # EP-002 Instruments and loops
-Harness: `291-ics-module` · Priority: 1 · Status: open
+Harness: `291-ics-module` · Priority: 1 · Status: in progress
 
 ## Goal
 Define every instrument and loop of the process.
@@ -14,7 +14,7 @@ What belongs to another harness: it is reached only through the communication co
 ## Stories
 - [ ] Research of the discipline.
 - [ ] `instrument-list` module.
-- [ ] `loop-sizing` module.
+- [x] `valve-sizing` module, the control valve part of `loop-sizing` (CHG-001 keeps what is open).
 
 ## Source in EPC-291
 none: written for this harness. Ported once, as in `docs/adr/0006-port-from-epc-291.md`.

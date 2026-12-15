@@ -1,0 +1,19 @@
+{
+ "valves": [
+  {"tag": "FV-101", "service": "caudal de agua de alimentación", "density_kg_m3": 998, "flow_max_m3_h": 40, "drop_max_bar": 1.2, "flow_min_m3_h": 12, "drop_min_bar": 2.0},
+  {"tag": "LV-102", "service": "nivel del tanque de condensado", "density_kg_m3": 960, "flow_max_m3_h": 8, "drop_max_bar": 0.6, "flow_min_m3_h": 1.5, "drop_min_bar": 0.9},
+  {"tag": "PV-103", "service": "presión de retorno de aceite", "density_kg_m3": 870, "flow_max_m3_h": 3, "drop_max_bar": 2.5, "flow_min_m3_h": 0.2, "drop_min_bar": 3.0}
+ ],
+ "catalogue": {
+  "name": "válvula globo de ejemplo (ficticia)",
+  "sizes": [
+   {"size": "1/2\"", "rated_cv": 4.5},
+   {"size": "3/4\"", "rated_cv": 9},
+   {"size": "1\"", "rated_cv": 14},
+   {"size": "1 1/2\"", "rated_cv": 32},
+   {"size": "2\"", "rated_cv": 55},
+   {"size": "3\"", "rated_cv": 120}
+  ]
+ },
+ "opening": {"lowest": 0.1, "highest": 0.8, "source": "criterio de diseño del ejemplo"}
+}
